@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "home-network-map"
+version = "1.0.0"
+description = "Passive local neighbor-cache inventory for personal networks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Project contributors"}]
+
+[project.scripts]
+home-network-map = "home_network_map.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
